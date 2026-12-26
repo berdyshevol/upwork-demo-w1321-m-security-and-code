@@ -1,5 +1,10 @@
 # RLS Audit Lens
 
+## Live demo
+
+https://upwork-demo-w1321-m-security-and-co.vercel.app
+
+
 An interactive security-review report for a multi-tenant **Supabase + Next.js** MVP, plus a live RLS policy checker.
 
 ## What it demonstrates
